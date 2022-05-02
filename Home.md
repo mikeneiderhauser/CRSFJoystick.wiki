@@ -17,7 +17,7 @@ Find me (HouseFPV) on FPVExchange or Discord if you need help getting it going.
 * [HouseFPV ELRS Joystick GitHub](https://github.com/mikeneiderhauser/CRSFJoystick)
 * [HouseFPV on FPVExchange](https://fpvexchange.com/user/HouseFPV)
 * * I have unpopulated boards, quads, and other electronics for sale up on [FPVExchange](https://fpvexchange.com/user/HouseFPV)
-* [TweetFPV Build and Demo Video](https://www.youtube.com/watch?v=Zuhfbobgm5A)
+* [TweetFPV Build and Demo Video](https://www.youtube.com/watch?v=Zuhfbobgm5A) - [TweetFPV.com](https://tweetfpv.com)
 * * See timestamp [14:44](https://youtu.be/Zuhfbobgm5A?t=884) for BT test
 * * See timestamp [16:55](https://youtu.be/Zuhfbobgm5A?t=1015) for ELRS Joystick Adapter test
 * [https://gamepad-tester.com](https://gamepad-tester.com/) - To test without a sim
