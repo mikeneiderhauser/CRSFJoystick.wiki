@@ -1,20 +1,27 @@
 Welcome to the CRSFJoystick wiki!
 
 # Usage
-Prebuilt adapters have ELRS Bind Phrase of 'elrssim'.  You can either re-flash your TX module to match this bind phrase or you can re-flash the RX inside of the adapter to set your own bind phrase using the ERLS configurator.
+This assumes some familiarity with ELRS and how to use the ELRS ecosystem.  Please refer to [expresslrs.org](https://www.expresslrs.org/2.0/).
+
+Prebuilt adapters have ELRS Bind Phrase of 'elrssim'.  I suggest you reflash the RX inside of the ELRS Joystick Adapter with your bind phrase.  This can be done via the WiFi flashing method.  The ELRS RX that is inside the adapter is marked on the bag it was shipped in.  As of 5/1/2022 both HappyModel EP2 and BetaFPV Lite RXs have been used.  A majority have been HappyModel EP2 RX's.
+
+Once flashed, make sure your radio binds and obtains link to the adapter.  Launch your favorite sim and configure your Radio as you normally would as if it were plugged in.  The ELRS Joystick Adapter should show up as a HID USB Device to your computer.  You can test without a sim using [https://gamepad-tester.com](https://gamepad-tester.com/).
+
+Tested with Liftoff, VelociDrone, DRL, DCL, TinyWhoopGO, and a handful of others.
 
 Think of the ELRS Joystick Adapter as a FC that can only be used for Sim.
 
-Find me of FPVExchange or Discord if you need help getting it going.
+Find me (HouseFPV) on FPVExchange or Discord if you need help getting it going.
 
 # Links
-[TweetFPV Build and Demo Video](https://www.youtube.com/watch?v=Zuhfbobgm5A) - See timestamp [14:44](https://youtu.be/Zuhfbobgm5A?t=884) for BT test compared to timestampt [16:55](https://youtu.be/Zuhfbobgm5A?t=1015) for ELRS Joystick Adapter test
-
-Please familiarize yourself with ELRS and how to flash [HERE!](https://www.expresslrs.org/2.0/)
-
-GitHub repo with everything you need to know - [HERE!](https://github.com/mikeneiderhauser/CRSFJoystick)
-
-I have unpopulated boards, quads, and other electronics for sale up on [FPVExchange](https://fpvexchange.com/user/HouseFPV)
+* [HouseFPV ELRS Joystick GitHub](https://github.com/mikeneiderhauser/CRSFJoystick)
+* [HouseFPV on FPVExchange](https://fpvexchange.com/user/HouseFPV)
+* * I have unpopulated boards, quads, and other electronics for sale up on [FPVExchange](https://fpvexchange.com/user/HouseFPV)
+* [TweetFPV Build and Demo Video](https://www.youtube.com/watch?v=Zuhfbobgm5A)
+* * See timestamp [14:44](https://youtu.be/Zuhfbobgm5A?t=884) for BT test
+* * See timestamp [16:55](https://youtu.be/Zuhfbobgm5A?t=1015) for ELRS Joystick Adapter test
+* [https://gamepad-tester.com](https://gamepad-tester.com/) - To test without a sim
+* [ELRS Website](https://www.expresslrs.org/2.0/)
 
 # Benefits
 Benefits to using this adapter over Bluetooth, hardwired, or other methods of connectivity.
